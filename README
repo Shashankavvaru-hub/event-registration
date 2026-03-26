@@ -1,0 +1,14 @@
+# Event Registration
+
+A simple event registration system for managing attendees and registrations.
+
+## Features
+
+- Register attendees for events
+- View registered participants
+- Manage event details
+- Track registration status
+
+## Installation
+
+1. Clone the repository:
